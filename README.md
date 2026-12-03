@@ -4,10 +4,10 @@
 
 A structured collection of handwritten Java learning notes designed to help students, developers, and job seekers master Java programming through organized visual study materials.
 
-![GitHub Repo stars](https://img.shields.io/github/stars/smbashadev/Java-Handwritten-Learning-Notes?style=for-the-badge)
-![GitHub forks](https://img.shields.io/github/forks/smbashadev/Java-Handwritten-Learning-Notes?style=for-the-badge)
-![GitHub last commit](https://img.shields.io/github/last-commit/smbashadev/Java-Handwritten-Learning-Notes?style=for-the-badge)
-![GitHub repo size](https://img.shields.io/github/repo-size/smbashadev/Java-Handwritten-Learning-Notes?style=for-the-badge)
+![GitHub Repo stars](https://img.shields.io/github/stars/smbasha-fsdev/1.07-Java-Handwritten-Learning-Notes?style=for-the-badge)
+![GitHub forks](https://img.shields.io/github/forks/smbasha-fsdev/1.07-Java-Handwritten-Learning-Notes?style=for-the-badge)
+![GitHub last commit](https://img.shields.io/github/last-commit/smbasha-fsdev/1.07-Java-Handwritten-Learning-Notes?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/smbasha-fsdev/1.07-Java-Handwritten-Learning-Notes?style=for-the-badge)
 
 </div>
 
@@ -247,7 +247,7 @@ Your support is greatly appreciated and motivates me to continue creating high-q
 
 If you find this repository useful, feel free to connect and explore more educational repositories.
 
-- GitHub: **https://github.com/smbashadev**
+- GitHub: **https://github.com/smbasha-fsdev**
 
 ---
 
