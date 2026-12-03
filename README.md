@@ -8,7 +8,6 @@ A structured collection of handwritten Java learning notes designed to help stud
 ![GitHub forks](https://img.shields.io/github/forks/smbashadev/Java-Handwritten-Learning-Notes?style=for-the-badge)
 ![GitHub last commit](https://img.shields.io/github/last-commit/smbashadev/Java-Handwritten-Learning-Notes?style=for-the-badge)
 ![GitHub repo size](https://img.shields.io/github/repo-size/smbashadev/Java-Handwritten-Learning-Notes?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
 </div>
 
